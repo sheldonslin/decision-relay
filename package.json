@@ -1,0 +1,12 @@
+{
+  "name": "decision-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Human-in-the-loop approvals for AI agents: push a question to your phone, read the answer back",
+  "bin": { "decision-relay": "scripts/ask.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node test/local.mjs"
+  }
+}
